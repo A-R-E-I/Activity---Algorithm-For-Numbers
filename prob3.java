@@ -12,15 +12,17 @@ public class prob3 {
 		System.out.print("Enter a number: ");
 		num = allinput.nextLine();
 		
+		int numEnt = Integer.parseInt(num);
+		
 		int numlen = num.length();
 		
 		int count = 0;
 		int sum = 0;
 		while(count < numlen)
 		{
-			 int position = num.charAt(count) - '0';
+			 int position = numEnt % 10;
 			 sum += position;
-			 
+			 numEnt = numEnt / 10; 
 			 count += 1;
 		}
 		System.out.print("Sum: " + sum);
